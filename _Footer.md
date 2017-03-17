@@ -1,0 +1,3 @@
+- AdpressoSDKの使用に際してはAdpressoの[利用規約](https://adpresso.valuecommerce.com/agreement_new)が適用されます。
+- AdpressoSDKでのiOSの開発に関してはAppleの利用規約に準じてください。
+- AdpressoSDKでのAndroidの開発に関してはGooglePlayServiceの利用規約に準じてください。
